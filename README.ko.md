@@ -88,6 +88,21 @@ npx claude-rx --path ~/.claude/CLAUDE.md
 | `--lang <lang>` | `en` | 리포트 언어 (`en` 또는 `ko`) |
 | `--json` | — | Claude Code 스킬이 사용하는 기계용 출력 — 채점 생략, 기계검증 처방 원자료 + 세션 발췌를 JSON으로 stdout 출력 (API 키 불필요) |
 
+
+## 빌드·테스트
+
+저장소의 GitHub Actions는 Node.js 22 환경에서 아래 명령을 실행합니다.
+
+```bash
+npm ci
+npm run build
+npm run lint
+npm test
+```
+
+이 검증은 CLI의 빌드·정적 검사·테스트를 확인합니다. 실제 Claude Code
+세션 로그나 Anthropic API를 사용하는 별도 사용자 환경까지 검증하는 것은 아닙니다.
+
 ## 로드맵
 
 - `--emit-hook <rule>` — 추천만이 아니라 hook 코드까지 생성
@@ -97,7 +112,7 @@ npx claude-rx --path ~/.claude/CLAUDE.md
 
 ## 버전 정책
 
-npm CLI(`claude-rx`)와 Claude Code 플러그인/스킬은 독립적으로 버전이 매겨집니다 — 현재 npm `0.1.1`, plugin `0.2.0`.
+npm CLI(`claude-rx`)와 Claude Code 플러그인/스킬은 독립적으로 버전이 매겨집니다 — 현재 npm `0.1.2`, plugin `0.2.0`.
 
 ## 라이선스
 
